@@ -1,37 +1,21 @@
 # Estructura
 
 ```text
-/src
-  /app
-    App.tsx
-    router.tsx
-    providers.tsx
-  /config
-    env.ts
-  /lib
-    supabase.ts
-    realtime.ts
+/app/src
   /auth
-    /pages
-      LoginPage.tsx
-      AuthCallbackPage.tsx
     /components
       AuthGuard.tsx
     /hooks
       useAuthSession.ts
-      useCurrentUser.ts
+    /pages
+      AuthCallbackPage.tsx
+      LoginPage.tsx
     /services
       auth.service.ts
-  /profiles
-    /hooks
-      useProfile.ts
-    /services
-      profiles.service.ts
-  /couples
+  /content
     /pages
-      CouplesPage.tsx
-      CreateCouplePage.tsx
-      JoinCouplePage.tsx
+      CategoriesPage.tsx
+  /couples
     /components
       CoupleCard.tsx
       InviteCodeBox.tsx
@@ -39,183 +23,197 @@
       useCouples.ts
       useCreateCouple.ts
       useJoinCouple.ts
+    /pages
+      CouplesPage.tsx
+      CreateCouplePage.tsx
+      JoinCouplePage.tsx
     /services
-      couples.service.ts
       couple-members.service.ts
-  /questions
-    /pages
-      QuestionsPage.tsx
-      NewQuestionPage.tsx
-    /components
-      QuestionForm.tsx
-      QuestionsTable.tsx
-    /hooks
-      useQuestions.ts
-      useCreateQuestion.ts
-      useDisableQuestion.ts
-    /services
-      questions.service.ts
-    /mappers
-      question.mapper.ts
-  /import
-    /pages
-      ImportQuestionsPage.tsx
-    /components
-      ImportDropzone.tsx
-      ImportSummary.tsx
-    /hooks
-      useExcelImport.ts
-    /services
-      import.service.ts
-    /parsers
-      excel.parser.ts
-    /validators
-      import.validator.ts
-  /sessions
-    /pages
-      SessionRouterPage.tsx
-      SessionWaitingPage.tsx
-      SessionSummaryPage.tsx
-    /components
-      ActiveSessionCard.tsx
-    /hooks
-      useActiveSessions.ts
-      useCreateSession.ts
-      useSession.ts
-      useSessionQuestions.ts
-      useSessionRealtime.ts
-    /services
-      sessions.service.ts
-      session-questions.service.ts
-      user-session-state.service.ts
+      couples.service.ts
   /game
     /phase1
-      /pages
-        Phase1Page.tsx
       /components
         AnswerQuestionCard.tsx
         PhaseProgress.tsx
       /hooks
         usePhase1Answers.ts
         usePhase1Progress.ts
+      /pages
+        Phase1Page.tsx
       /services
         answers.service.ts
     /phase2
-      /pages
-        Phase2Page.tsx
       /components
-        PredictionQuestionCard.tsx
         PhaseProgress.tsx
+        PredictionQuestionCard.tsx
       /hooks
         usePhase2Predictions.ts
         usePhase2Progress.ts
+      /pages
+        Phase2Page.tsx
       /services
         predictions.service.ts
     /phase3
-      /pages
-        Phase3Page.tsx
       /components
         RevealCard.tsx
         RevealControls.tsx
       /hooks
-        useRevealState.ts
         useRevealFeed.ts
+        useRevealState.ts
+      /pages
+        Phase3Page.tsx
       /services
-        reveal.service.ts
         free-text-validations.service.ts
-  /shared
+        reveal.service.ts
+  /import
     /components
-      PageShell.tsx
-      LoadingState.tsx
+      ImportDropzone.tsx
+      ImportSummary.tsx
+    /hooks
+      useExcelImport.ts
+    /pages
+      ImportQuestionsPage.tsx
+    /parsers
+      excel.parser.ts
+    /services
+      import-template.service.ts
+      import.service.ts
+    /validators
+      import.validator.ts
+  /lib
+    realtime.ts
+    supabase.ts
+  /profiles
+    /hooks
+      useProfile.ts
+    /services
+      profiles.service.ts
+  /questions
+    /components
+      QuestionForm.tsx
+      QuestionsTable.tsx
+    /hooks
+      useCreateQuestion.ts
+      useDisableQuestion.ts
+      useQuestions.ts
+    /pages
+      NewQuestionPage.tsx
+      QuestionsPage.tsx
+    /services
+      questions.service.ts
+  /sessions
+    /components
+      ActiveSessionCard.tsx
+      SessionStatusNotice.tsx
+    /hooks
+      useActiveSessions.ts
+      useCreateSession.ts
+      useSession.ts
+      useSessionQuestions.ts
+      useSessionRealtime.ts
+      useSessionScore.ts
+    /pages
+      SessionRouterPage.tsx
+      SessionSummaryPage.tsx
+      SessionWaitingPage.tsx
+    /services
+      session-questions.service.ts
+      sessions.service.ts
+      summary.service.ts
+      user-session-state.service.ts
+  /shared
+    /catalog
+      question-taxonomy.ts
+    /components
+      Button.tsx
       EmptyState.tsx
       ErrorState.tsx
-      Button.tsx
       Input.tsx
+      LoadingState.tsx
       Modal.tsx
+      PageShell.tsx
     /hooks
       useAsyncAction.ts
       useMountedRef.ts
-    /utils
-      dates.ts
-      errors.ts
-      strings.ts
-      ids.ts
     /types
       db.ts
       domain.ts
+    /utils
+      dates.ts
+      errors.ts
+      ids.ts
+      questions.ts
+      strings.ts
+  App.tsx
+  main.tsx
 ```
 
 # Módulos
 
-- `auth`: login, callback, sesión actual, guardas.
-- `profiles`: lectura de perfil actual.
-- `couples`: crear pareja, unirse por código, listar membresías.
-- `questions`: CRUD mínimo de preguntas de pareja.
-- `import`: parseo Excel, validación, inserción por lotes.
-- `sessions`: creación de sesión, lookup de sesión activa, routing por fase.
-- `game/phase1`: respuestas.
-- `game/phase2`: predicciones.
-- `game/phase3`: reveal y validación de free text.
-- `shared`: UI base, helpers y tipos.
+- `auth`: login, sesión y protección de rutas.
+- `content`: visualización de la taxonomía actual de preguntas.
+- `couples`: gestión de parejas y punto de entrada para iniciar sesiones.
+- `questions`: CRUD mínimo de preguntas usando `category + subcategory`.
+- `import`: descarga de plantilla, parseo Excel, validación e inserción batch.
+- `sessions`: creación de sesión por categoría, sesiones activas, routing por fase y resumen.
+- `game/phase1`: respuestas reales del jugador.
+- `game/phase2`: predicción de respuestas del partner.
+- `game/phase3`: reveal y validación de respuestas libres.
+- `shared`: catálogo, UI base, helpers y tipos.
 
-# Servicios
+# Reglas de diseño
 
-- Un servicio por tabla o RPC.
-- Los servicios solo hablan con Supabase.
-- Los hooks consumen servicios.
+- Los servicios hablan con Supabase.
+- Los hooks coordinan loading/error y consumen servicios.
 - Las páginas consumen hooks.
 - Los componentes no hacen queries directas.
+- La taxonomía vive en `shared/catalog/question-taxonomy.ts`.
 
-# Hooks necesarios
+# Contratos actuales
 
-- `useAuthSession`
-- `useCurrentUser`
-- `useProfile`
-- `useCouples`
-- `useCreateCouple`
-- `useJoinCouple`
-- `useQuestions`
-- `useCreateQuestion`
-- `useDisableQuestion`
-- `useExcelImport`
-- `useActiveSessions`
-- `useCreateSession`
-- `useSession`
-- `useSessionQuestions`
-- `useSessionRealtime`
-- `usePhase1Answers`
-- `usePhase1Progress`
-- `usePhase2Predictions`
-- `usePhase2Progress`
-- `useRevealState`
-- `useRevealFeed`
+- `questions`
+  - `type`
+  - `category`
+  - `subcategory`
+  - `intensity`
+  - `text`
+  - `options`
+- `game_sessions`
+  - `couple_id`
+  - `category`
+  - `status`
+  - `completed_at`
 
-# Servicios mínimos
+# Flujo de sesión
 
-- `auth.service.ts`
-- `profiles.service.ts`
-- `couples.service.ts`
-- `couple-members.service.ts`
-- `questions.service.ts`
-- `import.service.ts`
-- `sessions.service.ts`
-- `session-questions.service.ts`
-- `user-session-state.service.ts`
-- `answers.service.ts`
-- `predictions.service.ts`
-- `reveal.service.ts`
-- `free-text-validations.service.ts`
+1. Desde `CoupleCard.tsx`, la pareja elige una `category`.
+2. `sessions.service.ts` llama `fn_create_session(coupleId, category)`.
+3. La DB arma una sesión de 10 preguntas activas de esa categoría.
+4. La DB excluye preguntas ya usadas por esa pareja en sesiones `completed`.
+5. El frontend entra a `/session/:sessionId/phase1`.
 
-# Convenciones de nombres
+# Importación Excel
 
-- Componentes: `PascalCase.tsx`
-- Hooks: `useNombre.ts`
-- Servicios: `recurso.service.ts`
-- Mappers: `recurso.mapper.ts`
-- Validators: `recurso.validator.ts`
-- Parsers: `recurso.parser.ts`
-- Tipos globales: `domain.ts`, `db.ts`
-- Rutas: kebab-case en URL
+La hoja `Preguntas` usa estas columnas:
+
+- `question_id`
+- `is_example`
+- `type`
+- `category`
+- `subcategory`
+- `intensity`
+- `text`
+- `option_1`
+- `option_2`
+- `option_3`
+- `option_4`
+
+Reglas:
+
+- `is_example = true` se ignora.
+- `category + subcategory` deben existir en la taxonomía.
+- `question_id` mantiene idempotencia por scope.
+- `free_text` no lleva opciones.
 
 # Rutas frontend
 
@@ -227,6 +225,7 @@
 - `/couples/join`
 - `/questions`
 - `/questions/new`
+- `/categories`
 - `/import/questions`
 - `/session/:sessionId`
 - `/session/:sessionId/phase1`
@@ -234,14 +233,22 @@
 - `/session/:sessionId/phase3`
 - `/session/:sessionId/summary`
 
-# Responsabilidades
+# Responsabilidades clave
 
-- `lib/supabase.ts`: cliente único.
-- `lib/realtime.ts`: helpers de suscripción.
-- `sessions.service.ts`: RPC `fn_create_session`, lectura de `game_sessions`.
-- `answers.service.ts`: insert de respuestas y lectura propia.
-- `predictions.service.ts`: insert de predicciones y lectura propia.
-- `reveal.service.ts`: lectura de reveal permitido y avance de `reveal_position`.
-- `import.service.ts`: inserción batch e idempotencia.
-- `excel.parser.ts`: lectura de archivo y normalización de filas.
-- `import.validator.ts`: validación de columnas y reglas antes de insertar.
+- `question-taxonomy.ts`: fuente de verdad de categorías y subcategorías.
+- `questions.service.ts`: CRUD de preguntas.
+- `import-template.service.ts`: genera plantilla Excel actual.
+- `import.validator.ts`: valida compatibilidad con taxonomía.
+- `sessions.service.ts`: RPC `fn_create_session(coupleId, category)`.
+- `session-questions.service.ts`: carga preguntas de una sesión.
+- `errors.ts`: traduce errores funcionales de la DB.
+
+# SQL relacionado
+
+- `sql/06_migrate_questions_taxonomy.sql`
+  - migra `questions` de `category` única a `category + subcategory`
+- `sql/07_add_session_category.sql`
+  - agrega `game_sessions.category`
+  - actualiza `fn_create_session`
+  - filtra por categoría
+  - evita repetir preguntas ya jugadas por esa pareja
