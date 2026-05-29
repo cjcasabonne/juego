@@ -2,6 +2,41 @@
 
 Fecha: 2026-04-23
 
+---
+
+## Generación diaria de preguntas — 2026-05-29
+
+### Resultado
+```json
+{
+  "total_inserted": 60,
+  "inserted_rows_verified": 60,
+  "total_global_post_insert": 1290,
+  "categorias_cubiertas": 10,
+  "distribucion_por_categoria": {
+    "deep-talk": 6, "fantasy": 6, "fun-challenges": 6,
+    "hot-takes": 6, "icebreakers": 6, "preferences": 6,
+    "relationship": 6, "romantic": 6, "scenarios": 6, "sexy-questions": 6
+  },
+  "timestamp": "2026-05-29",
+  "status": "OK"
+}
+```
+
+### Validaciones
+- Corpus leído: 1230 preguntas en 13 bloques paginados de 100 ✓
+- Anti-duplicado semántico: sin coincidencias exactas ✓
+- type: todos válidos (multiple_choice | hybrid | free_text) ✓
+- category/subcategory: todos en taxonomía real de DB ✓
+- intensity: todos entre 1 y 5 ✓
+- options: array para mc/hybrid, NULL para free_text ✓
+- couple_id: NULL en todos ✓
+- is_active: true en todos ✓
+- INSERT batch único: 60 IDs retornados ✓
+- COUNT post-insert: 60 nuevas, 10/10 categorías ✓
+
+---
+
 ## QA ejecutado en workspace
 
 ### 1. Validacion estatica
