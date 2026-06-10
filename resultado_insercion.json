@@ -1,0 +1,29 @@
+{
+  "total_inserted": 60,
+  "timestamp": "2026-06-10T00:00:00Z",
+  "project_id": "pqqkvmmenqencuretwyx",
+  "categorias": [
+    "icebreakers",
+    "romantic",
+    "sexy-questions",
+    "deep-talk",
+    "relationship",
+    "fun-challenges",
+    "preferences",
+    "scenarios",
+    "hot-takes",
+    "fantasy"
+  ],
+  "tipos": [
+    "multiple_choice",
+    "hybrid",
+    "free_text"
+  ],
+  "intensidad_range": [
+    1,
+    5
+  ],
+  "is_active": true,
+  "couple_id": null,
+  "pipeline_status": "COMPLETADO"
+}
