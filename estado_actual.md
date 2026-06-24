@@ -17,7 +17,7 @@
 - [x] Flujo de join por invite code implementado
 - [x] CRUD minimo de preguntas de pareja implementado
 - [x] Importacion Excel implementada
-- [ ] Dataset inicial cargado
+- [x] Dataset inicial cargado (60 preguntas globales insertadas el 2026-06-24, total 240)
 - [x] RPC `fn_create_session` conectado al frontend
 - [x] Session router implementado
 - [x] Realtime de `game_sessions` implementado
