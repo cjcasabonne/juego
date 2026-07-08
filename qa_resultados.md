@@ -206,3 +206,18 @@ Lo que sigue bloqueado es:
 
 - SQL unificado: `sql/00_apply_all.sql`
 - Validacion posterior: `sql/05_smoke_checks.sql`
+
+## Rutina de generacion de preguntas — 2026-07-08
+
+- Corpus existente leido: `uploads/questions_20_por_categoria.json` (200) + `supabase-questions.json` (140, subconjunto sin `question_id`).
+- Candidatas generadas: 60, balanceadas 6 por cada una de las 10 categorias existentes (`icebreakers`, `romantic`, `sexy-questions`, `deep-talk`, `relationship`, `fun-challenges`, `preferences`, `scenarios`, `hot-takes`, `fantasy`).
+- Validacion aplicada sobre las 60:
+  - `type` en (`multiple_choice`, `hybrid`, `free_text`): OK
+  - `category`/`subcategory` dentro de la taxonomia existente (sin inventar nuevas): OK
+  - `intensity` entre 1 y 5, consistente con el resto de la subcategoria: OK
+  - mecanica de `options` (`free_text` sin options; `multiple_choice`/`hybrid` con array): OK
+  - duplicado semantico contra el corpus existente (340 registros, 200 textos unicos): 0 duplicados
+  - duplicado interno entre las 60: 0 duplicados
+- Archivos generados: `scripts/generate_upload_questions_batch2.mjs`, `uploads/questions_60_nuevas.json`, `uploads/questions_60_nuevas.xlsx`.
+- **Insercion en base de datos: NO ejecutada.** El servidor MCP de Supabase conectado a esta sesion solo expone el proyecto `liberalespe` (`pqqkvmmenqencuretwyx`, estado `INACTIVE`), que no corresponde al proyecto de este juego (`fldwyncytunzadjnsuer`, referenciado arriba en "Conectividad minima Supabase"). No existe `app/.env` con credenciales reales en este entorno, solo `app/.env.example`. Insertar contra el proyecto disponible habria escrito en una base de datos equivocada.
+- Accion recomendada: importar `uploads/questions_60_nuevas.xlsx` manualmente desde `/import/questions` en la app (flujo ya implementado, con deduplicacion por `question_id` y scope) una vez confirmado el proyecto Supabase correcto, o conectar el MCP de Supabase al proyecto `fldwyncytunzadjnsuer` y repetir la insercion.

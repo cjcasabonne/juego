@@ -125,6 +125,13 @@
 
 # Registro manual
 
+## 2026-07-08 — Rutina diaria de generacion de preguntas
+
+- Generadas y validadas 60 preguntas nuevas (6 por cada una de las 10 categorias existentes), sin duplicados contra el corpus de 200 existentes.
+- Guardadas en `uploads/questions_60_nuevas.json` / `.xlsx` (script: `scripts/generate_upload_questions_batch2.mjs`), listas para importar via `/import/questions`.
+- Insercion directa en Supabase NO realizada: el MCP de Supabase disponible en esta sesion solo expone el proyecto `liberalespe` (INACTIVE), distinto del proyecto real de este juego (`fldwyncytunzadjnsuer`). Ver detalle en `qa_resultados.md`.
+- Pendiente: conectar el MCP de Supabase al proyecto correcto o importar el archivo manualmente, luego confirmar 60 filas activas insertadas.
+
 ## Hecho hoy
 - Auth real con magic link, callback y guard.
 - Modulo base de parejas: listado, crear y unirse.
