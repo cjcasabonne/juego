@@ -123,6 +123,23 @@
 - [ ] Crear 2 usuarios de prueba
 - [ ] Ejecutar QA vivo con 2 usuarios
 
+# Rutina de generacion de preguntas — 2026-07-15
+
+- Se ejecuto la rutina automatica de generacion controlada de 60 preguntas nuevas.
+- Corpus existente leido desde `uploads/questions_20_por_categoria.json` (200 preguntas, 5 por subcategoria, 10 categorias x 4 subcategorias) como referencia anti-duplicado, ya que no hubo forma de leer la tabla `questions` en vivo (ver bloqueo abajo).
+- Se generaron y validaron 60 preguntas nuevas balanceadas: 6 por categoria (10 categorias), 20 multiple_choice / 20 hybrid / 20 free_text, sin duplicados de texto ni de `question_id` contra el corpus existente ni entre si, todas con pares categoria/subcategoria validos contra `question-taxonomy.ts` e intensidad entre 1 y 5.
+- Artefactos generados (no aplicados a la base de datos real):
+  - `scripts/generate_batch_2026_07_15.mjs` (generador con validacion anti-duplicado incorporada)
+  - `uploads/questions_60_batch_2026_07_15.json`
+  - `uploads/questions_60_batch_2026_07_15.sql` (INSERT listo para ejecutar manualmente contra el proyecto Supabase real de la app)
+
+## Bloqueo: sin insercion real en la base de datos
+
+- La automatizacion de esta sesion solo tiene acceso MCP a un proyecto Supabase distinto (`liberalespe`, ref `pqqkvmmenqencuretwyx`), no relacionado con esta app. No se leyo ni se escribio nada en ese proyecto.
+- El proyecto real de la app es `fldwyncytunzadjnsuer` (ver `qa_resultados.md` / `nextjs_supabase_ssr_referencia.md`); esta sesion no tiene credenciales ni conexion a ese proyecto.
+- Ademas, la policy de RLS en `sql/policies/04_questions_policies.sql` solo permite `INSERT` en `questions` cuando `couple_id IS NOT NULL` (preguntas de pareja). No existe policy de `INSERT` para preguntas globales (`couple_id IS NULL`) via rol `authenticated`; esa insercion solo es posible con `service_role` (SQL Editor manual), igual que en la carga anterior de las 200 preguntas.
+- Por lo tanto: `total_inserted = 0` en esta ejecucion. Queda pendiente que el dueño del proyecto corra `uploads/questions_60_batch_2026_07_15.sql` en el SQL Editor del proyecto Supabase correcto (o conecte el conector Supabase de esta sesion a ese proyecto) para completar la insercion.
+
 # Registro manual
 
 ## Hecho hoy
