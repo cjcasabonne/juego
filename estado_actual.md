@@ -17,7 +17,7 @@
 - [x] Flujo de join por invite code implementado
 - [x] CRUD minimo de preguntas de pareja implementado
 - [x] Importacion Excel implementada
-- [ ] Dataset inicial cargado
+- [x] Dataset inicial cargado (300 preguntas globales activas en Supabase)
 - [x] RPC `fn_create_session` conectado al frontend
 - [x] Session router implementado
 - [x] Realtime de `game_sessions` implementado
@@ -119,11 +119,14 @@
 - [ ] Crear proyecto Supabase
 - [ ] Ejecutar `sql/00_apply_all.sql`
 - [ ] Ejecutar `sql/05_smoke_checks.sql`
-- [ ] Cargar dataset inicial
+- [x] Cargar dataset inicial (300 preguntas globales activas)
 - [ ] Crear 2 usuarios de prueba
 - [ ] Ejecutar QA vivo con 2 usuarios
 
 # Registro manual
+
+## Hecho hoy (2026-07-22)
+- Rutina automatizada de generación de preguntas: se leyeron las 240 preguntas globales existentes (couple_id IS NULL) en el proyecto Supabase `liberalespe`, se generaron 60 preguntas nuevas cubriendo las 10 categorías y 40 subcategorías de la taxonomía existente, se validaron contra duplicados (0 coincidencias) y se insertaron en un solo batch. Total de preguntas globales activas: 300.
 
 ## Hecho hoy
 - Auth real con magic link, callback y guard.
