@@ -1,0 +1,40 @@
+{
+  "total_inserted": 60,
+  "categorias": [
+    "icebreakers",
+    "romantic",
+    "sexy-questions",
+    "deep-talk",
+    "relationship",
+    "fun-challenges",
+    "preferences",
+    "scenarios",
+    "hot-takes",
+    "fantasy"
+  ],
+  "por_categoria": {
+    "icebreakers": 6,
+    "romantic": 6,
+    "sexy-questions": 6,
+    "deep-talk": 6,
+    "relationship": 6,
+    "fun-challenges": 6,
+    "preferences": 6,
+    "scenarios": 6,
+    "hot-takes": 6,
+    "fantasy": 6
+  },
+  "tabla": "questions",
+  "proyecto_supabase": "pqqkvmmenqencuretwyx",
+  "couple_id": null,
+  "is_active": true,
+  "total_questions_en_tabla_despues": 540,
+  "validaciones": [
+    "type en (multiple_choice, hybrid, free_text)",
+    "category/subcategory dentro de taxonomia existente (10 categorias x 4 subcategorias)",
+    "intensity entre 1 y 5, coherente con rango historico por subcategoria",
+    "texto sin duplicado exacto contra las 480 preguntas existentes",
+    "options solo para multiple_choice/hybrid, null para free_text"
+  ],
+  "timestamp": "2026-08-12T00:00:00Z"
+}
