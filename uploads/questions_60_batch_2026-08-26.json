@@ -1,0 +1,1162 @@
+[
+  {
+    "category": "icebreakers",
+    "subcategory": "quick-picks",
+    "type": "multiple_choice",
+    "intensity": 1,
+    "text": "¿Qué gesto usas casi siempre para abrir una conversación con alguien que acabas de conocer?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "una sonrisa"
+      },
+      {
+        "id": "opt_2",
+        "text": "un comentario curioso"
+      },
+      {
+        "id": "opt_3",
+        "text": "una pregunta directa"
+      },
+      {
+        "id": "opt_4",
+        "text": "un chiste rápido"
+      }
+    ]
+  },
+  {
+    "category": "icebreakers",
+    "subcategory": "quick-picks",
+    "type": "free_text",
+    "intensity": 1,
+    "text": "¿Qué señal te confirma en los primeros minutos que quieres seguir hablando con alguien?",
+    "options": null
+  },
+  {
+    "category": "icebreakers",
+    "subcategory": "first-impressions",
+    "type": "hybrid",
+    "intensity": 2,
+    "text": "¿Qué detalle de la energía de alguien te hace sentir cómodo de inmediato?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "su calma"
+      },
+      {
+        "id": "opt_2",
+        "text": "su seguridad"
+      },
+      {
+        "id": "opt_3",
+        "text": "su curiosidad"
+      },
+      {
+        "id": "opt_4",
+        "text": "otra cosa"
+      }
+    ]
+  },
+  {
+    "category": "icebreakers",
+    "subcategory": "first-impressions",
+    "type": "multiple_choice",
+    "intensity": 1,
+    "text": "¿Qué parte de la forma de hablar de alguien te genera más confianza al conocerlo?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "el tono"
+      },
+      {
+        "id": "opt_2",
+        "text": "la claridad"
+      },
+      {
+        "id": "opt_3",
+        "text": "la pausa al escuchar"
+      },
+      {
+        "id": "opt_4",
+        "text": "el humor"
+      }
+    ]
+  },
+  {
+    "category": "icebreakers",
+    "subcategory": "daily-habits",
+    "type": "hybrid",
+    "intensity": 2,
+    "text": "¿Qué costumbre tuya del fin de semana crees que sorprendería a alguien que recién te conoce?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "dormir hasta tarde"
+      },
+      {
+        "id": "opt_2",
+        "text": "planear todo"
+      },
+      {
+        "id": "opt_3",
+        "text": "no planear nada"
+      },
+      {
+        "id": "opt_4",
+        "text": "otra cosa"
+      }
+    ]
+  },
+  {
+    "category": "icebreakers",
+    "subcategory": "would-you-rather",
+    "type": "free_text",
+    "intensity": 2,
+    "text": "¿Preferirías que una cita salga tal cual la imaginaste o que te sorprenda por completo?",
+    "options": null
+  },
+  {
+    "category": "romantic",
+    "subcategory": "sweet-moments",
+    "type": "multiple_choice",
+    "intensity": 1,
+    "text": "¿Qué gesto cotidiano te hace sentir cuidado sin que nadie diga nada?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "un café servido a tiempo"
+      },
+      {
+        "id": "opt_2",
+        "text": "una llamada sin motivo"
+      },
+      {
+        "id": "opt_3",
+        "text": "un abrazo espontáneo"
+      },
+      {
+        "id": "opt_4",
+        "text": "un mensaje de buenos días"
+      }
+    ]
+  },
+  {
+    "category": "romantic",
+    "subcategory": "sweet-moments",
+    "type": "free_text",
+    "intensity": 2,
+    "text": "¿Qué momento breve del día se siente más tierno cuando lo comparten en silencio?",
+    "options": null
+  },
+  {
+    "category": "romantic",
+    "subcategory": "memories",
+    "type": "hybrid",
+    "intensity": 3,
+    "text": "¿Qué tipo de recuerdo prefieres guardar aunque el tiempo pase?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "uno divertido"
+      },
+      {
+        "id": "opt_2",
+        "text": "uno emotivo"
+      },
+      {
+        "id": "opt_3",
+        "text": "uno espontáneo"
+      },
+      {
+        "id": "opt_4",
+        "text": "otro tipo"
+      }
+    ]
+  },
+  {
+    "category": "romantic",
+    "subcategory": "memories",
+    "type": "multiple_choice",
+    "intensity": 2,
+    "text": "¿Qué elemento hace que un recuerdo se vuelva imborrable para ti?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "con quién estabas"
+      },
+      {
+        "id": "opt_2",
+        "text": "lo que sentiste"
+      },
+      {
+        "id": "opt_3",
+        "text": "lo inesperado"
+      },
+      {
+        "id": "opt_4",
+        "text": "el lugar"
+      }
+    ]
+  },
+  {
+    "category": "romantic",
+    "subcategory": "future-together",
+    "type": "hybrid",
+    "intensity": 3,
+    "text": "¿Qué meta compartida te gustaría empezar a construir este año?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "un proyecto"
+      },
+      {
+        "id": "opt_2",
+        "text": "un viaje"
+      },
+      {
+        "id": "opt_3",
+        "text": "un hábito nuevo"
+      },
+      {
+        "id": "opt_4",
+        "text": "otra meta"
+      }
+    ]
+  },
+  {
+    "category": "romantic",
+    "subcategory": "love-language",
+    "type": "free_text",
+    "intensity": 2,
+    "text": "¿Qué forma de cariño sientes que das más de lo que recibes?",
+    "options": null
+  },
+  {
+    "category": "sexy-questions",
+    "subcategory": "light",
+    "type": "multiple_choice",
+    "intensity": 2,
+    "text": "¿Qué ambiente te predispone más a un momento romántico sin prisa?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "luz tenue"
+      },
+      {
+        "id": "opt_2",
+        "text": "música suave"
+      },
+      {
+        "id": "opt_3",
+        "text": "silencio cómodo"
+      },
+      {
+        "id": "opt_4",
+        "text": "cercanía física"
+      }
+    ]
+  },
+  {
+    "category": "sexy-questions",
+    "subcategory": "light",
+    "type": "free_text",
+    "intensity": 2,
+    "text": "¿Qué gesto sutil de tu pareja te genera más conexión sin que diga nada?",
+    "options": null
+  },
+  {
+    "category": "sexy-questions",
+    "subcategory": "flirty",
+    "type": "hybrid",
+    "intensity": 3,
+    "text": "¿Qué tipo de mensaje te deja pensando en la otra persona el resto del día?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "uno directo"
+      },
+      {
+        "id": "opt_2",
+        "text": "uno misterioso"
+      },
+      {
+        "id": "opt_3",
+        "text": "uno con humor"
+      },
+      {
+        "id": "opt_4",
+        "text": "otro tipo"
+      }
+    ]
+  },
+  {
+    "category": "sexy-questions",
+    "subcategory": "flirty",
+    "type": "multiple_choice",
+    "intensity": 2,
+    "text": "¿Qué prefieres cuando notas que hay química evidente?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "acercarte tú"
+      },
+      {
+        "id": "opt_2",
+        "text": "esperar que se acerquen"
+      },
+      {
+        "id": "opt_3",
+        "text": "jugar con el momento"
+      },
+      {
+        "id": "opt_4",
+        "text": "decirlo directo"
+      }
+    ]
+  },
+  {
+    "category": "sexy-questions",
+    "subcategory": "spicy",
+    "type": "hybrid",
+    "intensity": 4,
+    "text": "¿Qué prefieres cuando la tensión sube pero nadie lo dice en voz alta?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "seguir el juego"
+      },
+      {
+        "id": "opt_2",
+        "text": "romper el silencio"
+      },
+      {
+        "id": "opt_3",
+        "text": "esperar una señal clara"
+      },
+      {
+        "id": "opt_4",
+        "text": "cambiar de tema"
+      }
+    ]
+  },
+  {
+    "category": "sexy-questions",
+    "subcategory": "savage",
+    "type": "free_text",
+    "intensity": 5,
+    "text": "¿Qué fantasía intensa mantienes en secreto porque te da pudor decirla en voz alta?",
+    "options": null
+  },
+  {
+    "category": "deep-talk",
+    "subcategory": "values",
+    "type": "multiple_choice",
+    "intensity": 3,
+    "text": "¿Qué valor tuyo se pone más a prueba cuando estás cansado o de mal humor?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "la paciencia"
+      },
+      {
+        "id": "opt_2",
+        "text": "la honestidad"
+      },
+      {
+        "id": "opt_3",
+        "text": "el respeto"
+      },
+      {
+        "id": "opt_4",
+        "text": "la calma"
+      }
+    ]
+  },
+  {
+    "category": "deep-talk",
+    "subcategory": "values",
+    "type": "free_text",
+    "intensity": 3,
+    "text": "¿Qué creencia personal estarías dispuesto a replantear si notaras que te hace daño?",
+    "options": null
+  },
+  {
+    "category": "deep-talk",
+    "subcategory": "fears",
+    "type": "hybrid",
+    "intensity": 4,
+    "text": "¿Qué miedo tuyo aparece justo cuando sientes que todo va bien?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "perder lo logrado"
+      },
+      {
+        "id": "opt_2",
+        "text": "ser abandonado"
+      },
+      {
+        "id": "opt_3",
+        "text": "decepcionar"
+      },
+      {
+        "id": "opt_4",
+        "text": "no merecerlo"
+      }
+    ]
+  },
+  {
+    "category": "deep-talk",
+    "subcategory": "fears",
+    "type": "multiple_choice",
+    "intensity": 4,
+    "text": "¿Qué situación despierta más rápido un miedo que creías superado?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "el silencio prolongado"
+      },
+      {
+        "id": "opt_2",
+        "text": "una crítica inesperada"
+      },
+      {
+        "id": "opt_3",
+        "text": "sentirte ignorado"
+      },
+      {
+        "id": "opt_4",
+        "text": "un cambio repentino"
+      }
+    ]
+  },
+  {
+    "category": "deep-talk",
+    "subcategory": "dreams",
+    "type": "hybrid",
+    "intensity": 3,
+    "text": "¿Qué sueño tuyo depende más de tu decisión que de la suerte?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "uno profesional"
+      },
+      {
+        "id": "opt_2",
+        "text": "uno personal"
+      },
+      {
+        "id": "opt_3",
+        "text": "uno creativo"
+      },
+      {
+        "id": "opt_4",
+        "text": "otro tipo"
+      }
+    ]
+  },
+  {
+    "category": "deep-talk",
+    "subcategory": "identity",
+    "type": "free_text",
+    "intensity": 4,
+    "text": "¿Qué parte de ti solo aparece cuando sientes que nadie te está juzgando?",
+    "options": null
+  },
+  {
+    "category": "relationship",
+    "subcategory": "communication",
+    "type": "multiple_choice",
+    "intensity": 3,
+    "text": "¿Qué necesitas primero cuando algo te molestó pero no quieres exagerar?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "tiempo para pensar"
+      },
+      {
+        "id": "opt_2",
+        "text": "decirlo de inmediato"
+      },
+      {
+        "id": "opt_3",
+        "text": "que pregunten cómo estás"
+      },
+      {
+        "id": "opt_4",
+        "text": "un espacio tranquilo"
+      }
+    ]
+  },
+  {
+    "category": "relationship",
+    "subcategory": "communication",
+    "type": "free_text",
+    "intensity": 3,
+    "text": "¿Qué te frena más para iniciar una conversación difícil con tu pareja aunque sepas que es necesaria?",
+    "options": null
+  },
+  {
+    "category": "relationship",
+    "subcategory": "trust",
+    "type": "hybrid",
+    "intensity": 4,
+    "text": "¿Qué comportamiento repetido reconstruye tu confianza mejor que una promesa grande?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "la puntualidad"
+      },
+      {
+        "id": "opt_2",
+        "text": "la transparencia"
+      },
+      {
+        "id": "opt_3",
+        "text": "el seguimiento constante"
+      },
+      {
+        "id": "opt_4",
+        "text": "la coherencia"
+      }
+    ]
+  },
+  {
+    "category": "relationship",
+    "subcategory": "trust",
+    "type": "multiple_choice",
+    "intensity": 3,
+    "text": "¿Qué acción constante te convence más de que puedes confiar en alguien?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "que cumpla lo que dice"
+      },
+      {
+        "id": "opt_2",
+        "text": "que sea claro"
+      },
+      {
+        "id": "opt_3",
+        "text": "que no exagere"
+      },
+      {
+        "id": "opt_4",
+        "text": "que escuche de verdad"
+      }
+    ]
+  },
+  {
+    "category": "relationship",
+    "subcategory": "boundaries",
+    "type": "hybrid",
+    "intensity": 3,
+    "text": "¿Qué límite personal prefieres establecer antes de que una relación avance demasiado rápido?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "mi tiempo a solas"
+      },
+      {
+        "id": "opt_2",
+        "text": "mi forma de comunicarme"
+      },
+      {
+        "id": "opt_3",
+        "text": "mi espacio personal"
+      },
+      {
+        "id": "opt_4",
+        "text": "otro límite"
+      }
+    ]
+  },
+  {
+    "category": "relationship",
+    "subcategory": "conflict",
+    "type": "free_text",
+    "intensity": 4,
+    "text": "¿Qué necesitas escuchar justo después de una discusión fuerte para bajar la guardia?",
+    "options": null
+  },
+  {
+    "category": "fun-challenges",
+    "subcategory": "dares",
+    "type": "multiple_choice",
+    "intensity": 2,
+    "text": "¿Qué tipo de reto aceptarías sin pensarlo si tu pareja te lo propone?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "uno ridículo"
+      },
+      {
+        "id": "opt_2",
+        "text": "uno creativo"
+      },
+      {
+        "id": "opt_3",
+        "text": "uno de valentía"
+      },
+      {
+        "id": "opt_4",
+        "text": "uno romántico"
+      }
+    ]
+  },
+  {
+    "category": "fun-challenges",
+    "subcategory": "dares",
+    "type": "free_text",
+    "intensity": 2,
+    "text": "¿Qué reto pequeño te daría más risa nerviosa antes de aceptarlo?",
+    "options": null
+  },
+  {
+    "category": "fun-challenges",
+    "subcategory": "missions",
+    "type": "hybrid",
+    "intensity": 2,
+    "text": "¿Qué actividad corta en pareja les ayudaría a sentirse más unidos esta semana?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "cocinar algo nuevo"
+      },
+      {
+        "id": "opt_2",
+        "text": "salir sin plan"
+      },
+      {
+        "id": "opt_3",
+        "text": "hablar de un tema pendiente"
+      },
+      {
+        "id": "opt_4",
+        "text": "otra actividad"
+      }
+    ]
+  },
+  {
+    "category": "fun-challenges",
+    "subcategory": "missions",
+    "type": "multiple_choice",
+    "intensity": 1,
+    "text": "¿Qué tipo de misión de pareja te motiva más a cumplir?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "una sorpresa"
+      },
+      {
+        "id": "opt_2",
+        "text": "un reto físico"
+      },
+      {
+        "id": "opt_3",
+        "text": "una conversación honesta"
+      },
+      {
+        "id": "opt_4",
+        "text": "una salida espontánea"
+      }
+    ]
+  },
+  {
+    "category": "fun-challenges",
+    "subcategory": "roleplay",
+    "type": "hybrid",
+    "intensity": 3,
+    "text": "¿Qué tono de personaje te divertiría más interpretar por una noche?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "misterioso"
+      },
+      {
+        "id": "opt_2",
+        "text": "cómico"
+      },
+      {
+        "id": "opt_3",
+        "text": "seguro"
+      },
+      {
+        "id": "opt_4",
+        "text": "dramático"
+      }
+    ]
+  },
+  {
+    "category": "fun-challenges",
+    "subcategory": "chaos",
+    "type": "free_text",
+    "intensity": 3,
+    "text": "¿Qué locura improvisada dirías que sí sin pensarlo si tu pareja te la propone hoy mismo?",
+    "options": null
+  },
+  {
+    "category": "preferences",
+    "subcategory": "dates",
+    "type": "multiple_choice",
+    "intensity": 1,
+    "text": "¿Qué tipo de cita elegirías si solo tuvieras una tarde libre?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "un café largo"
+      },
+      {
+        "id": "opt_2",
+        "text": "una caminata"
+      },
+      {
+        "id": "opt_3",
+        "text": "ver una película"
+      },
+      {
+        "id": "opt_4",
+        "text": "cocinar juntos"
+      }
+    ]
+  },
+  {
+    "category": "preferences",
+    "subcategory": "dates",
+    "type": "free_text",
+    "intensity": 2,
+    "text": "¿Qué momento breve de una cita común te hace sentir que fue mejor de lo esperado?",
+    "options": null
+  },
+  {
+    "category": "preferences",
+    "subcategory": "food",
+    "type": "hybrid",
+    "intensity": 1,
+    "text": "¿Qué comida te recuerda enseguida un buen momento compartido con alguien?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "algo casero"
+      },
+      {
+        "id": "opt_2",
+        "text": "algo nuevo"
+      },
+      {
+        "id": "opt_3",
+        "text": "algo dulce"
+      },
+      {
+        "id": "opt_4",
+        "text": "algo picante"
+      }
+    ]
+  },
+  {
+    "category": "preferences",
+    "subcategory": "food",
+    "type": "multiple_choice",
+    "intensity": 2,
+    "text": "¿Qué prefieres cuando planean una cena especial en casa?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "cocinar juntos"
+      },
+      {
+        "id": "opt_2",
+        "text": "pedir algo rico"
+      },
+      {
+        "id": "opt_3",
+        "text": "probar una receta nueva"
+      },
+      {
+        "id": "opt_4",
+        "text": "mantener lo de siempre"
+      }
+    ]
+  },
+  {
+    "category": "preferences",
+    "subcategory": "lifestyle",
+    "type": "hybrid",
+    "intensity": 2,
+    "text": "¿Qué tanto cederías de tu estilo de vida actual por encajar mejor con el de tu pareja?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "totalmente"
+      },
+      {
+        "id": "opt_2",
+        "text": "en parte"
+      },
+      {
+        "id": "opt_3",
+        "text": "poco"
+      },
+      {
+        "id": "opt_4",
+        "text": "depende de qué"
+      }
+    ]
+  },
+  {
+    "category": "preferences",
+    "subcategory": "gifts",
+    "type": "free_text",
+    "intensity": 2,
+    "text": "¿Qué tipo de detalle pequeño te haría sentir realmente pensado?",
+    "options": null
+  },
+  {
+    "category": "scenarios",
+    "subcategory": "dream-date",
+    "type": "multiple_choice",
+    "intensity": 2,
+    "text": "¿Qué escenario elegirías para una cita que quieras recordar siempre?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "frente al mar"
+      },
+      {
+        "id": "opt_2",
+        "text": "en la ciudad"
+      },
+      {
+        "id": "opt_3",
+        "text": "en casa arreglada"
+      },
+      {
+        "id": "opt_4",
+        "text": "en un lugar nuevo"
+      }
+    ]
+  },
+  {
+    "category": "scenarios",
+    "subcategory": "dream-date",
+    "type": "free_text",
+    "intensity": 3,
+    "text": "¿Qué elemento sorpresa transformaría una cita común en un recuerdo especial?",
+    "options": null
+  },
+  {
+    "category": "scenarios",
+    "subcategory": "weekend-plan",
+    "type": "hybrid",
+    "intensity": 1,
+    "text": "¿Qué no puede faltar para que un domingo se sienta completo en pareja?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "dormir hasta tarde"
+      },
+      {
+        "id": "opt_2",
+        "text": "salir a caminar"
+      },
+      {
+        "id": "opt_3",
+        "text": "ver a amigos"
+      },
+      {
+        "id": "opt_4",
+        "text": "quedarse en pareja"
+      }
+    ]
+  },
+  {
+    "category": "scenarios",
+    "subcategory": "weekend-plan",
+    "type": "multiple_choice",
+    "intensity": 1,
+    "text": "¿Qué prioriza más tu sábado libre?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "descansar"
+      },
+      {
+        "id": "opt_2",
+        "text": "socializar"
+      },
+      {
+        "id": "opt_3",
+        "text": "hacer algo productivo"
+      },
+      {
+        "id": "opt_4",
+        "text": "planear algo con tu pareja"
+      }
+    ]
+  },
+  {
+    "category": "scenarios",
+    "subcategory": "vacation-mode",
+    "type": "hybrid",
+    "intensity": 2,
+    "text": "¿Qué destino elegirías para una escapada corta de fin de semana?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "playa"
+      },
+      {
+        "id": "opt_2",
+        "text": "montaña"
+      },
+      {
+        "id": "opt_3",
+        "text": "ciudad nueva"
+      },
+      {
+        "id": "opt_4",
+        "text": "quedarse cerca"
+      }
+    ]
+  },
+  {
+    "category": "scenarios",
+    "subcategory": "home-vs-out",
+    "type": "free_text",
+    "intensity": 1,
+    "text": "¿Qué detalle hace que una noche sin salir se sienta tan buena como un plan elaborado?",
+    "options": null
+  },
+  {
+    "category": "hot-takes",
+    "subcategory": "opinions",
+    "type": "multiple_choice",
+    "intensity": 3,
+    "text": "¿Qué idea sobre el amor defendías antes y hoy ves distinto?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "creer en el amor a primera vista"
+      },
+      {
+        "id": "opt_2",
+        "text": "pensar que todo se soluciona hablando"
+      },
+      {
+        "id": "opt_3",
+        "text": "creer que los opuestos se atraen"
+      },
+      {
+        "id": "opt_4",
+        "text": "otra idea"
+      }
+    ]
+  },
+  {
+    "category": "hot-takes",
+    "subcategory": "opinions",
+    "type": "free_text",
+    "intensity": 3,
+    "text": "¿Qué patrón dañino ves repetirse en muchas relaciones sin que la gente lo note?",
+    "options": null
+  },
+  {
+    "category": "hot-takes",
+    "subcategory": "debates",
+    "type": "hybrid",
+    "intensity": 3,
+    "text": "¿Qué debate clásico de pareja te parece que no tiene una única respuesta correcta?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "gastos compartidos"
+      },
+      {
+        "id": "opt_2",
+        "text": "tiempo con amigos"
+      },
+      {
+        "id": "opt_3",
+        "text": "redes sociales"
+      },
+      {
+        "id": "opt_4",
+        "text": "celos"
+      }
+    ]
+  },
+  {
+    "category": "hot-takes",
+    "subcategory": "debates",
+    "type": "multiple_choice",
+    "intensity": 2,
+    "text": "¿Qué postura sobre las relaciones a distancia te parece más realista?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "funcionan si hay confianza"
+      },
+      {
+        "id": "opt_2",
+        "text": "son más difíciles de lo que parecen"
+      },
+      {
+        "id": "opt_3",
+        "text": "dependen del tiempo"
+      },
+      {
+        "id": "opt_4",
+        "text": "no son para todos"
+      }
+    ]
+  },
+  {
+    "category": "hot-takes",
+    "subcategory": "controversial",
+    "type": "hybrid",
+    "intensity": 4,
+    "text": "¿Con cuál de estas posturas sobre el amor estarías de acuerdo aunque incomode?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "el amor no siempre basta"
+      },
+      {
+        "id": "opt_2",
+        "text": "la rutina también es amor"
+      },
+      {
+        "id": "opt_3",
+        "text": "los celos no son prueba de cariño"
+      },
+      {
+        "id": "opt_4",
+        "text": "otra postura"
+      }
+    ]
+  },
+  {
+    "category": "hot-takes",
+    "subcategory": "red-flags",
+    "type": "free_text",
+    "intensity": 4,
+    "text": "¿Qué gesto discreto te hace bajar la velocidad antes de confiar del todo en alguien?",
+    "options": null
+  },
+  {
+    "category": "fantasy",
+    "subcategory": "secret-wishes",
+    "type": "multiple_choice",
+    "intensity": 3,
+    "text": "¿Qué necesitas sentir para dejar de guardarte un deseo que llevas tiempo pensando?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "mucha confianza"
+      },
+      {
+        "id": "opt_2",
+        "text": "el momento correcto"
+      },
+      {
+        "id": "opt_3",
+        "text": "que lo pregunten"
+      },
+      {
+        "id": "opt_4",
+        "text": "seguridad total"
+      }
+    ]
+  },
+  {
+    "category": "fantasy",
+    "subcategory": "secret-wishes",
+    "type": "free_text",
+    "intensity": 4,
+    "text": "¿Qué deseo pequeño llevas guardando solo porque nunca ha surgido el momento correcto?",
+    "options": null
+  },
+  {
+    "category": "fantasy",
+    "subcategory": "alternate-universe",
+    "type": "hybrid",
+    "intensity": 2,
+    "text": "¿Qué decisión importante cambiarías primero si vivieras una vida distinta?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "dónde vivo"
+      },
+      {
+        "id": "opt_2",
+        "text": "a quién elegí"
+      },
+      {
+        "id": "opt_3",
+        "text": "mi trabajo"
+      },
+      {
+        "id": "opt_4",
+        "text": "otra decisión"
+      }
+    ]
+  },
+  {
+    "category": "fantasy",
+    "subcategory": "alternate-universe",
+    "type": "multiple_choice",
+    "intensity": 3,
+    "text": "Si pudieras revivir el momento exacto en que se conocieron, ¿qué mantendrías igual sin dudarlo?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "nada"
+      },
+      {
+        "id": "opt_2",
+        "text": "el lugar"
+      },
+      {
+        "id": "opt_3",
+        "text": "lo que dije"
+      },
+      {
+        "id": "opt_4",
+        "text": "el momento"
+      }
+    ]
+  },
+  {
+    "category": "fantasy",
+    "subcategory": "power-dynamics",
+    "type": "hybrid",
+    "intensity": 4,
+    "text": "¿Qué necesitas sentir antes de ceder el control en un momento íntimo?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "confianza total"
+      },
+      {
+        "id": "opt_2",
+        "text": "límites claros"
+      },
+      {
+        "id": "opt_3",
+        "text": "mucha conexión"
+      },
+      {
+        "id": "opt_4",
+        "text": "seguridad propia"
+      }
+    ]
+  },
+  {
+    "category": "fantasy",
+    "subcategory": "what-if",
+    "type": "free_text",
+    "intensity": 3,
+    "text": "¿Qué \"y si...\" sobre ustedes dos te gustaría finalmente resolver?",
+    "options": null
+  }
+]
