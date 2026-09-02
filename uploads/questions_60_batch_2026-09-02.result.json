@@ -1,0 +1,20 @@
+{
+  "total_inserted": 60,
+  "categorias": [
+    "icebreakers",
+    "romantic",
+    "sexy-questions",
+    "deep-talk",
+    "relationship",
+    "fun-challenges",
+    "preferences",
+    "scenarios",
+    "hot-takes",
+    "fantasy"
+  ],
+  "por_categoria": 6,
+  "total_questions_couple_id_null_antes": 660,
+  "total_questions_couple_id_null_despues": 720,
+  "timestamp": "2026-09-02T10:40:20Z",
+  "supabase_project_id": "pqqkvmmenqencuretwyx"
+}
