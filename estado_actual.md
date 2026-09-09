@@ -144,3 +144,37 @@
 
 ## Siguiente accion
 - Ejecutar `sql/05_smoke_checks.sql` dentro de SQL Editor y confirmar que las tablas/RPC existen en el mismo proyecto configurado en `app/.env`.
+
+## Registro: intento de generacion automatica de 60 preguntas (2026-09-09)
+
+- Se intento ejecutar la rutina automatica de generacion + insercion de 60
+  preguntas nuevas en `questions` (couple_id NULL, is_active=true) cubriendo
+  las 10 categorias de `app/src/shared/catalog/question-taxonomy.ts`.
+- Generacion y validacion offline: completadas.
+  - `scripts/generate_batch_002_questions.mjs` genera 60 filas nuevas
+    (`global_<categoria>_021`..`026`), 6 por categoria, cubriendo las 4
+    subcategorias de cada una.
+  - `scripts/validate_batch_002_questions.mjs` valida taxonomia, tipo,
+    intensidad (1-5), texto (<=500 y no vacio), opciones minimas para
+    `multiple_choice`/`hybrid`, `options` nulo en `free_text`, y deduplica
+    contra `uploads/questions_20_por_categoria.json` (200 preguntas) y
+    `supabase-questions.json` (140 preguntas). Resultado: 60/60 validas, 0
+    errores, 10/10 categorias cubiertas.
+  - Salidas: `uploads/questions_batch_002_60.json`,
+    `uploads/questions_batch_002_60.xlsx`,
+    `uploads/questions_batch_002_60.validation.json`.
+- Insercion en la base de datos real: **no realizada, bloqueada**.
+  - El backend de este proyecto usa `https://fldwyncytunzadjnsuer.supabase.co`
+    (ver `qa_resultados.md`), y a la fecha de la ultima QA ese proyecto
+    respondia `404` en PostgREST para todas las tablas y RPC esperadas.
+  - No hay `app/.env` con credenciales reales en este workspace (esta en
+    `.gitignore` y no se encontro ningun archivo de entorno).
+  - Los unicos proyectos Supabase accesibles desde esta sesion via MCP
+    (`liberalespe`, `yanapakuy-piloto-upc`) no corresponden a este proyecto;
+    no se escribio nada en ellos.
+- Accion pendiente para completar la insercion real: resolver el bloqueo de
+  provisioning ya documentado arriba (crear/confirmar el proyecto Supabase
+  correcto, aplicar `sql/00_apply_all.sql`, configurar `app/.env`), y luego
+  importar `uploads/questions_batch_002_60.xlsx` desde
+  `/import/questions` en la app, o correr un insert batch con credenciales
+  reales.
